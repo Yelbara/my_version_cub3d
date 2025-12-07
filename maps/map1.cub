@@ -1,0 +1,14 @@
+F 164,169,20
+C 153,204,255
+
+NO /home/yael-bar/Desktop/cub3d/xpm_files/north.xpm
+SO /home/yael-bar/Desktop/cub3d/xpm_files/south.xpm
+WE /home/yael-bar/Desktop/cub3d/xpm_files/west.xpm
+EA /home/yael-bar/Desktop/cub3d/xpm_files/east.xpm
+
+
+    111111111
+    110000111
+1111100001
+101100E01
+111111111

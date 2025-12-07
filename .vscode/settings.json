@@ -1,0 +1,22 @@
+{
+    "files.associations": {
+        "cub3d.h": "c",
+        "stdio.h": "c",
+        "stdlib.h": "c",
+        "unistd.h": "c",
+        "*.def": "c",
+        "*.inc": "c",
+        "forward_list": "c",
+        "io_context": "c",
+        "functional": "c",
+        "barrier": "c",
+        "bitset": "c",
+        "fstream": "c",
+        "istream": "c",
+        "ranges": "c",
+        "streambuf": "c",
+        "variant": "c",
+        "dynamic_bitset": "c",
+        "format": "c"
+    }
+}
